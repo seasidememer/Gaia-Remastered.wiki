@@ -4,6 +4,10 @@ Let's start by blocking out the scenery in basic shapes. We'll use this to figur
 
 ![blocking meshes](https://i.imgur.com/koDw45K.png)
 
+## Before you start
+
+Open the github client and click ``Repository -> Pull``. Don't try working on old files, the reasoning for which should be obvious.
+
 ## Modelling in Blender
 
 Clone the repo and open the .blend file in a recent version of the Blender 2.8 beta.
