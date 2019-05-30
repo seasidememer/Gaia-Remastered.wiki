@@ -26,7 +26,19 @@ Use the default settings by pressing ``Operator Presets -> Default`` then export
 
 Open the park in NL2 and your meshes should be present and with their materials.
 
+## GIT
+
+Your github client should show the files you've changed. Add a note to say what you've added then click the ``commit`` button
+
+![git commit](https://i.imgur.com/kAcHWYM.png)
+
+Your commit hasn't been pushed to the server yet, so click either of the two ``push origin`` buttons to do that.
+
+![git push](https://i.imgur.com/XkRkruY.png)
+
+check back on the [github page](https://github.com/seasidememer/Gaia-Remastered) to confirm that worked, you should see your commit note against some of the folders/files.
+
+## Your instructions suck
+
 Ping me on discord if you need any help
-
-
 
